@@ -1,0 +1,7 @@
+fun int writeInt(int n) = write(n)
+
+
+fun int main() =
+    let x = 2 * 3 in
+    let y = 4 + 1 in
+    writeInt(y)
